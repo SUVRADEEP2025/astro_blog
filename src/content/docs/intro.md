@@ -1,8 +1,9 @@
 ---
 title: Introduction
 description: How to use this boilerplate.
+slug: intro
+date: '2026-12-11T20:37:37.366Z'
 ---
-
 This is a basic displayable [Starlight](https://starlight.astro.build/) boilerplate. It includes:
 
 - A splash home page (`src/content/docs/index.mdx`)
